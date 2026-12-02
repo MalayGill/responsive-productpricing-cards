@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudForge Pricing Plans | Malay Gill</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <main class="pricing-wrapper">
+    <section class="pricing-section" aria-labelledby="pricing-heading">
+      <header class="pricing-header">
+        <p class="eyebrow">Simple, transparent pricing</p>
+        <h2 id="pricing-heading">Choose the right plan for your workflow</h2>
+        <p class="subtitle">Start free for 14 days. Upgrade, downgrade, or cancel anytime.</p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing cycle">
+          <button type="button" id="monthly" class="toggle-btn active" aria-pressed="true">
+            Monthly
+          </button>
+          <button type="button" id="yearly" class="toggle-btn" aria-pressed="false">
+            Yearly <span class="discount-pill">Save 20%</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="pricing-grid">
+        <!-- Starter Plan -->
+        <article class="card">
+          <div class="card-header">
+            <h3>Starter</h3>
+            <p class="plan-desc">Essential tools for solo developers and hobby projects.</p>
+          </div>
+          <div class="price-row">
+            <span class="currency">₹</span>
+            <span class="price" data-monthly="499" data-yearly="4790">499</span>
+            <span class="unit">per month</span>
+          </div>
+          <ul class="features">
+            <li>Up to 3 active projects</li>
+            <li>5 GB cloud storage</li>
+            <li>Community forum support</li>
+            <li>Basic analytics dashboard</li>
+            <li>Automatic SSL certificates</li>
+          </ul>
+          <a href="#starter" class="btn btn-outline">Get Started</a>
+        </article>
+
+        <article class="card popular">
+          <span class="badge-ribbon">Most Popular</span>
+          <div class="card-header">
+            <h3>Pro</h3>
+            <p class="plan-desc">Built for growing creators and fullstack builders shipping fast.</p>
+          </div>
+          <div class="price-row">
+            <span class="currency">₹</span>
+            <span class="price" data-monthly="1299" data-yearly="12470">1299</span>
+            <span class="unit">per month</span>
+          </div>
+          <ul class="features">
+            <li>Unlimited active projects</li>
+            <li>50 GB high-speed SSD storage</li>
+            <li>Priority 24/7 email &amp; chat support</li>
+            <li>Custom domains &amp; staging previews</li>
+            <li>Automated daily backups</li>
+          </ul>
+          <a href="#pro" class="btn btn-primary">Start Pro Trial</a>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Team</h3>
+            <p class="plan-desc">Advanced collaboration and security for engineering squads.</p>
+          </div>
+          <div class="price-row">
+            <span class="currency">₹</span>
+            <span class="price" data-monthly="2999" data-yearly="28790">2999</span>
+            <span class="unit">per month</span>
+          </div>
+          <ul class="features">
+            <li>Up to 15 team seats included</li>
+            <li>250 GB shared cloud storage</li>
+            <li>Dedicated account manager</li>
+            <li>Role-based access &amp; audit logs</li>
+            <li>99.99% uptime SLA guarantee</li>
+          </ul>
+          <a href="#team" class="btn btn-outline">Contact Sales</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
